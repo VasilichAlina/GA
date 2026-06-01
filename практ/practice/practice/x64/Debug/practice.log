@@ -1,0 +1,17 @@
+﻿  practice.cpp
+H:\4 семестр\практика\practice\practice\practice.cpp(105,57): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+H:\4 семестр\практика\practice\practice\practice.cpp(105,57): warning C4267:         with
+H:\4 семестр\практика\practice\practice\practice.cpp(105,57): warning C4267:         [
+H:\4 семестр\практика\practice\practice\practice.cpp(105,57): warning C4267:             _Ty=int
+H:\4 семестр\практика\practice\practice\practice.cpp(105,57): warning C4267:         ]
+H:\4 семестр\практика\practice\practice\practice.cpp(114,57): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+H:\4 семестр\практика\practice\practice\practice.cpp(114,57): warning C4267:         with
+H:\4 семестр\практика\practice\practice\practice.cpp(114,57): warning C4267:         [
+H:\4 семестр\практика\practice\practice\practice.cpp(114,57): warning C4267:             _Ty=int
+H:\4 семестр\практика\practice\practice\practice.cpp(114,57): warning C4267:         ]
+H:\4 семестр\практика\practice\practice\practice.cpp(124,20): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+H:\4 семестр\практика\practice\practice\practice.cpp(258,25): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+H:\4 семестр\практика\practice\practice\practice.cpp(258,62): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+H:\4 семестр\практика\practice\practice\practice.cpp(259,25): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+H:\4 семестр\практика\practice\practice\practice.cpp(259,61): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  practice.vcxproj -> H:\4 семестр\практика\practice\x64\Debug\practice.exe
